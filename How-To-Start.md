@@ -1,6 +1,7 @@
 # SoundSpotter Projekt - How to Start
 
-Willkommen im SoundSpotter-Projekt! Diese Anleitung hilft dir, das Projekt lokal auf deinem Rechner einzurichten und loszulegen.
+Willkommen im SoundSpotter-Projekt! 
+Diese Anleitung hilft dir, das Projekt lokal auf deinem Rechner einzurichten und loszulegen.
 
 [[_TOC_]]
 
@@ -55,7 +56,9 @@ i - für iOS
 a - für Android  
 ```
 
-Siehe Screenshot: ![NPM Start](/Uploads/Projektdokumentation/NPM%20Start.png)
+Siehe Screenshot: 
+
+![NPM Start](https://github.com/user-attachments/assets/33bc70d0-4e03-49c5-ad9d-ad9603e9420e)
 
 ### Schritt 6: Coden
 
