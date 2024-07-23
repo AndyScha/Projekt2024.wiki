@@ -34,7 +34,7 @@ Durch die konsequente Nutzung unserer Kommunikationskanäle und die Einhaltung u
 
 ## Frontend
 
-![Frontend](/Uploads/Projektdokumentation/Techstack/Frontend.png)
+<img width="702" alt="Frontend" src="https://github.com/user-attachments/assets/fa280e8a-445c-44a0-9b5d-b3db69fcabba">
 
 * React Native
   * JavaScript
@@ -69,7 +69,7 @@ Durch die konsequente Nutzung unserer Kommunikationskanäle und die Einhaltung u
 
 ## Backend
 
-![Backend](/Uploads/Projektdokumentation/Techstack/Backend.png)
+<img width="702" alt="Backend" src="https://github.com/user-attachments/assets/63af2f74-2bdc-446b-93eb-d8f21a54ce46">
 
 * Firebase
   * Firebase Authentication
@@ -99,7 +99,7 @@ Durch die konsequente Nutzung unserer Kommunikationskanäle und die Einhaltung u
 
 ## Testing
 
-![Testing](/Uploads/Projektdokumentation/Techstack/Testing.png)
+<img width="702" alt="Testing" src="https://github.com/user-attachments/assets/5c173cec-287d-4f6f-afb1-ba5867ce7fcb">
 
 * CI/CD
   * Jest
@@ -114,7 +114,7 @@ Durch die konsequente Nutzung unserer Kommunikationskanäle und die Einhaltung u
 
 ## Deployment
 
-![Deployment](/Uploads/Projektdokumentation/Techstack/Deployment.png)
+<img width="702" alt="Deployment" src="https://github.com/user-attachments/assets/d9791df5-c8c0-4413-bf44-7489e56578aa">
 
 * Expo
   * Die App
@@ -134,7 +134,7 @@ Durch die konsequente Nutzung unserer Kommunikationskanäle und die Einhaltung u
 
 ## Visualisierung des Tech-Stacks
 
-![Teckstack](/Uploads/Projektdokumentation/Techstack.png)
+<img width="2062" alt="Techstack" src="https://github.com/user-attachments/assets/fe1df936-7fc2-4914-bd20-be6023d7d4d6">
 
 # Projekt Planung
 
