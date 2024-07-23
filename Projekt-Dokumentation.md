@@ -182,7 +182,7 @@ Außerdem war es uns wichtig, dass die NutzerInnen der App die Möglichkeit habe
 
 ### Event-erstellen-Screen
 
-![Event](https://github.com/user-attachments/assets/d1149414-6d58-47b1-859b-9907c04735b0)
+![Erstellen](https://github.com/user-attachments/assets/34e55f39-2d2f-445f-8f36-1c85a4c8eca6)
 
 ### Profil-Screens
 
@@ -194,7 +194,7 @@ Außerdem war es uns wichtig, dass die NutzerInnen der App die Möglichkeit habe
 
 ### Event-Screens
 
-![Event](/Uploads/Projektdokumentation/Mockups/Event.png)
+![Event](https://github.com/user-attachments/assets/d1149414-6d58-47b1-859b-9907c04735b0)
 
 # Erkenntnisse & Herausforderungen
 
