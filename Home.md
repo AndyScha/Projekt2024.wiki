@@ -10,7 +10,7 @@ Wir freuen uns, dich im Team zu haben und gemeinsam diese spannende Reise zu bes
 
 Wir sind ein engagiertes Team von Studierenden der BHT und Fachleuten vom RBB, die gemeinsam daran arbeiten, neue Formate für Medienproduktionen im Bereich Musik zu entwickeln. Unsere Projektleitung liegt in den Händen von Prof. Dr. Robert Strzebkowski auf Seiten der BHT und Ralf Zehr vom RBB. Diese App wurde im Rahmen des Moduls "Projekt" im Sommersemester 2024 entwickelt.
 
-![Gruppenbild](/s86131/RBB_Street_Music_App/-/wikis/Uploads/Home/Gruppenbild.png)
+![Gruppenbild](https://github.com/user-attachments/assets/7bc3e3f2-9bdd-4042-b011-53dd9edb29c6)
 
 ## Was wir machen
 
