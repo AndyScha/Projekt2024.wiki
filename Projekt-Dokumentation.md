@@ -126,7 +126,7 @@ Durch die konsequente Nutzung unserer Kommunikationskanäle und die Einhaltung u
 
 #### Die App
 
-![Suche](/Uploads/Projektdokumentation/App-QRCode.png) oder über vollgenden Link: [Expo App](https://expo.dev/preview/update?message=Test%20r%C3%BCckg%C3%A4ngig&updateRuntimeVersion=1.0.0&createdAt=2024-07-15T14%3A18%3A11.464Z&slug=exp&projectId=adbb7f36-abf4-4ddd-97c4-5c81ea770bce&group=1228494c-26ba-4060-bc45-302a2de2256b)
+![App-QRCode](https://github.com/user-attachments/assets/804a93f9-72d3-4895-af63-332e72aeb62c) oder über vollgenden Link: [Expo App](https://expo.dev/preview/update?message=Test%20r%C3%BCckg%C3%A4ngig&updateRuntimeVersion=1.0.0&createdAt=2024-07-15T14%3A18%3A11.464Z&slug=exp&projectId=adbb7f36-abf4-4ddd-97c4-5c81ea770bce&group=1228494c-26ba-4060-bc45-302a2de2256b)
 
 ### GitLab
 
