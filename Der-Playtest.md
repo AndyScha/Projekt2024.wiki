@@ -8,6 +8,7 @@ Die Anweisungen und Richtlinien für den Playtest haben wir auf Deutsch vorberei
 Über einen QR-Code konnten die TesterInnen einen bereitgestellten Testbogen ausfüllen.
 
 ![QR-Code](https://github.com/user-attachments/assets/b1372096-ce29-4a72-bca0-55e8abf57ef8)
+
 [SoundSpotter_Umfrage_Ergebnisse.pdf](https://github.com/user-attachments/files/16348308/SoundSpotter_Umfrage_Ergebnisse.pdf)
 
 ## 1. Aufgabe
