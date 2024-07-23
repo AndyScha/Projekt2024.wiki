@@ -165,7 +165,8 @@ US#308: Als Administrator möchte ich Benutzer anzeigen.\
 
 # User Flow Diagramm
 
-![Diagramm.png](uploads/9f401504febf694bb090e73d76437595/Diagramm.png){width="4670" height="7072"}[FigJam Link zum Diagramm](https://www.figma.com/board/bGL5Nfk8tmxIuPgwqBmJCj/Untitled?node-id=0-1&t=t2vTYV10WFLz10Bl-1)
+<img width="4670" alt="Diagramm" src="https://github.com/user-attachments/assets/759cfb3f-2923-45ed-9722-8fc811da8386">
+
 
 # Mock-ups
 
@@ -177,19 +178,19 @@ Außerdem war es uns wichtig, dass die NutzerInnen der App die Möglichkeit habe
 
 ### Suche-Screen
 
-![Suche](/Uploads/Projektdokumentation/Mockups/Suche.png)
+![Suche](https://github.com/user-attachments/assets/fb4ed86f-6ff3-40e9-b9a3-7608fcc5bcad)
 
 ### Event-erstellen-Screen
 
-![Erstellen](/Uploads/Projektdokumentation/Mockups/Erstellen.png)
+![Event](https://github.com/user-attachments/assets/d1149414-6d58-47b1-859b-9907c04735b0)
 
 ### Profil-Screens
 
-![Profil](/Uploads/Projektdokumentation/Mockups/Profil.png)
+![Profil](https://github.com/user-attachments/assets/468c6bae-6dc9-40e5-912f-a5917775c9d5)
 
 ### Karten-Screens
 
-![Karte](/Uploads/Projektdokumentation/Mockups/Karte.png)
+![Karte](https://github.com/user-attachments/assets/b2aa9f6e-6300-4f9b-9ab5-1d1473b7875e)
 
 ### Event-Screens
 
@@ -200,7 +201,9 @@ Außerdem war es uns wichtig, dass die NutzerInnen der App die Möglichkeit habe
 Im Verlauf des Projekts stießen wir auf verschiedene Herausforderungen, wobei 3 Aspekte für unsere Gruppe besonders schwierig waren. Durch Ausdauer und das Lernen aus diesen Erfahrungen gelang es uns jedoch, diese zu überwinden:
 
 - **Projektmanagement und Team**: Zu Beginn des Projekts hatten wir Schwierigkeiten, eine effiziente Teamdynamik zu entwickeln, da wir es gewohnt waren, individuell oder in kleinen Gruppen zu arbeiten. Diese mangelnde Erfahrung führte anfangs zu Problemen bei der Zeitplanung und Organisation. Mit der Zeit lernten wir jedoch, wie wichtig klare Kommunikation und Rollenverteilung sind. Durch regelmäßige Meetings, das Einführen agiler Methoden wie Sprints und Daily Stand-ups sowie das Delegieren spezifischer Verantwortlichkeiten verbesserten wir unsere Zusammenarbeit erheblich. Am Ende des Projekts waren wir in der Lage, als kohäsives Team von sieben Personen effizient zusammenzuarbeiten und unsere Ziele grade noch so zu erreichen.
+
 - **Firebase/Firestore/Storage/Auth**: Die Integration von Firebase-Diensten stellte unser Team vor einige Herausforderungen. Bei der Authentifizierung hatten wir Schwierigkeiten mit der sicheren und benutzerfreundlichen Einrichtung von Anmelde- und Registrierungsprozessen. Firestore brachte Probleme bei der Datenmodellierung und effizienten Abfrage mit sich, da die NoSQL-Struktur ungewohnt war. Firebase Storage bereitete uns Schwierigkeiten bei der Handhabung großer Mediendateien, insbesondere bei der Optimierung von Upload- und Download-Geschwindigkeiten sowie der Verwaltung von Zugriffsrechten. Diese Herausforderungen führten zu Verzögerungen und erforderten intensive Teamarbeit und kontinuierliches Lernen, um die Dienste erfolgreich zu integrieren und eine stabile Anwendung zu entwickeln.
+
 - **React Native und Expo**: Die Arbeit mit React Native und Expo stellte unser Team vor einige Herausforderungen. Zunächst hatten wir alle nur begrenzte Erfahrung mit React Native, was dazu führte, dass wir uns intensiv in die Dokumentation und die Best Practices einarbeiten mussten. Dies verlangsamte unseren Entwicklungsprozess zu Beginn erheblich. Darüber hinaus stießen wir auf spezifische Probleme mit Expo, insbesondere in Bezug auf die Kompatibilität und die Performance auf verschiedenen Geräten. Einige Funktionen, die in React Native ohne Expo problemlos funktionierten, bereiteten uns in der Expo-Umgebung Schwierigkeiten. Dies erforderte zusätzliche Debugging-Zeit und Anpassungen unseres Codes. Ein weiteres Problem war das Handling von nativen Modulen. Da Expo eine Managed Workflow-Plattform ist, konnten wir nicht ohne weiteres auf alle nativen Module zugreifen, was unsere Flexibilität einschränkte. Wir mussten oft nach Workarounds suchen oder unsere Anforderungen anpassen, um innerhalb der Grenzen von Expo zu bleiben. Diese Herausforderungen führten zu Verzögerungen und erforderten zusätzliche Zeit und Ressourcen, um stabile Lösungen zu entwickeln. Letztendlich haben wir jedoch durch Hartnäckigkeit und Teamarbeit gelernt, diese Probleme zu bewältigen und eine funktionsfähige Anwendung zu erstellen.
 
 Im Allgemeinen war die Umsetzung mit den neuen Frameworks sehr zeitintensiv, womit keiner gerechnet hatte. Erschwert wurde die Arbeit auch dadurch, dass wir uns ausschließlich für Frameworks entschieden haben, mit deren Bedienung wir noch nicht ausreichend vertraut waren. Für zukünftige Projekte haben wir gelernt, dass der Einstieg deutlich einfacher wäre, wenn wir uns besser auf das bereits erlangte Wissen berufen, statt eine breite Palette neuer Dinge auszuprobieren.
